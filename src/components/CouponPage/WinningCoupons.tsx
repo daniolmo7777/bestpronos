@@ -4,6 +4,7 @@
 import { WONNING_COUPONS } from "@/constants/data";
 import ScaleCarousel from "../Embla-carousel/ScaleCarousel";
 import { Activity } from "lucide-react";
+import "./WinningCoupons.css";
 
 export default function WinningCoupons({
   whatsappLink,
@@ -13,11 +14,19 @@ export default function WinningCoupons({
   const coupons = WONNING_COUPONS;
 
   return (
-    <section id="winningCouponsSection" className="py-10">
-      <h2 className="section-title flex justify-center items-center gap-2">
-        <Activity size={46} color="#3B82F6" />Les Derniers coupons{" "}
-        <span className="text-blue-500">gagnants</span>
+    <section id="winningCouponsSection">
+      <h2 className="section-title">
+        <Activity strokeWidth={2.2} aria-hidden="true" />
+        Nos derniers coupons <span>gagnants</span>
       </h2>
+
+      <p className="section-subtitle">
+        Gains <strong>réels</strong>
+        <span className="dot-sep">•</span>
+        <strong>vérifiés</strong>
+        <span className="dot-sep">•</span>
+        mis à jour chaque semaine
+      </p>
 
       {/* On passe les données au composant client */}
       <ScaleCarousel winCoupons={coupons} whatsappLink={whatsappLink} />

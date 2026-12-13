@@ -1,0 +1,86 @@
+/* components/WinningCoupons.css — styles scopés sous #winningCouponsSection */
+
+#winningCouponsSection {
+  position: relative;
+  padding: 44px 20px 40px;
+  z-index: 1;
+  background:
+    radial-gradient(ellipse at center top, rgba(59, 130, 246, 0.08) 0%, transparent 55%),
+    transparent;
+}
+
+/* TITRE */
+#winningCouponsSection .section-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 26px;
+  line-height: 1.15;
+  margin: 0 auto 8px;
+  text-align: center;
+  color: #fff;
+  letter-spacing: 0.02em;
+  max-width: 540px;
+}
+
+#winningCouponsSection .section-title svg {
+  color: var(--gold);
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  filter: drop-shadow(0 0 12px rgba(59, 130, 246, 0.45));
+}
+
+#winningCouponsSection .section-title span {
+  background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: var(--gold);
+}
+
+/* SOUS-TITRE */
+#winningCouponsSection .section-subtitle {
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 0 auto 26px;
+  max-width: 380px;
+  line-height: 1.55;
+  padding: 0 12px;
+}
+
+#winningCouponsSection .section-subtitle strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+#winningCouponsSection .section-subtitle .dot-sep {
+  display: inline-block;
+  margin: 0 6px;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  #winningCouponsSection {
+    padding: 32px 16px 28px;
+  }
+
+  #winningCouponsSection .section-title {
+    font-size: 21px;
+    gap: 8px;
+  }
+
+  #winningCouponsSection .section-title svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  #winningCouponsSection .section-subtitle {
+    font-size: 12px;
+    margin-bottom: 22px;
+  }
+}

@@ -52,7 +52,7 @@ const handleWhatsAppClick = () => {
         onClick={handleWhatsAppClick}
       >
         <span className="btn-icon"><SquareArrowRightEnter size={18} /></span>
-        Rejoindre la chaîne WhatsApp
+        Rejoindre le groupe WhatsApp
       </a>
     </div>
   );
