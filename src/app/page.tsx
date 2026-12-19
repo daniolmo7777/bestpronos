@@ -42,7 +42,7 @@ export default function Home() {
           {/* On distribue le lien à chaque composant via les props */}
           <Hero/>
           <div className="divider"></div>
-          <WinningCoupons whatsappLink={whatsappLink} />
+          {/* <WinningCoupons whatsappLink={whatsappLink} /> */}
           
           <div className="divider"></div>
           <InterstitialCTA whatsappLink={whatsappLink} />

@@ -27,7 +27,13 @@ export default function Hero() {
       <div className="hero-glow" />
 
       <div className="hero-logo">
-        <Image src="/logo1.webp" alt="Logo" width={110} height={110} priority />
+        <Image
+          src="/logo_pk.png"
+          alt="Logo"
+          width={110}
+          height={110}
+          priority
+        />
       </div>
 
       <div className="badge">
